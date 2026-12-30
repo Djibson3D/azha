@@ -8,7 +8,7 @@
  *  - EXPEDITEUR   : une adresse du même domaine que le site (ex. site@azha.fr),
  *                   sinon les messages risquent d'arriver en spam.
  */
-const DESTINATAIRE = 'contact@azha.fr';
+const DESTINATAIRE = 'ADRESSE-A-CONFIRMER@exemple.fr'; // adresse pro d'AZHA, à confirmer avec Amandine
 const EXPEDITEUR   = 'site@azha.fr';
 
 header('Content-Type: application/json; charset=utf-8');
@@ -109,4 +109,4 @@ if (@mail(DESTINATAIRE, $sujet, $corps, implode("\r\n", $entetes))) {
     repondre(true, 'Message envoyé.');
 }
 
-repondre(false, 'L\'envoi n\'a pas pu aboutir. Vous pouvez écrire directement à ' . DESTINATAIRE . '.', 500);
+repondre(false, 'L\'envoi n\'a pas pu aboutir. Vous pouvez joindre AZHA au 06 29 46 32 89.', 500);

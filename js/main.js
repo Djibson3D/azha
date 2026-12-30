@@ -119,7 +119,7 @@
       .then(function (res) {
         if (res.ok) {
           statut.className = 'form-statut ok';
-          statut.textContent = 'Merci ! Votre demande a bien été envoyée. Amandine vous répondra très vite.';
+          statut.textContent = 'Merci pour votre message. Cabinet de style AZHA vous répondra dans les meilleurs délais.';
           form.reset();
           document.getElementById('ts').value = Date.now();
         } else {
@@ -130,7 +130,7 @@
         statut.className = 'form-statut ko';
         statut.textContent = (err && err.message && err.message !== 'erreur' && err.message !== 'Failed to fetch')
           ? err.message
-          : 'L\'envoi n\'a pas pu aboutir. Vous pouvez écrire directement à contact@azha.fr.';
+          : 'L\'envoi n\'a pas pu aboutir. Vous pouvez joindre AZHA au 06 29 46 32 89.';
       })
       .finally(function () {
         btnEnvoyer.disabled = false;

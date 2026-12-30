@@ -1,26 +1,29 @@
-# Site One Page AZHA — v2 (cahier des charges + charte v2)
+# Site One Page AZHA — v3 (cahier des charges v2 + charte finale)
 
 ## Contenu
 - `index.html` : le site (7 sections du cahier des charges)
-- `css/style.css` : palette et typographies de la charte (Cormorant Garamond, Arial, Montserrat)
-- `fonts/` : polices hébergées sur le site (aucun appel à Google, donc rien à déclarer côté cookies)
+- `css/style.css` : palette de la charte (doré #C7AB58, brun #452828, ivoire #F7F4EE) et typographies (titres Georgia Pro Cond, texte Arial, menu et boutons Arial Bold)
 - `js/main.js` : menu fixe et hamburger, défilement fluide, vérification du formulaire
 - `contact.php` : envoi du formulaire par e-mail, avec anti-spam (champ piège, délai minimum, limite par IP)
 - `mentions-legales.html`, `confidentialite.html` : à compléter
-- `assets/` : logo site web (en-tête), logo secondaire (pied de page), monogramme (favicon + élément graphique), en doré plat #CAB575
+- `assets/` : logo site web V3 (en-tête), logo principal V1 (pied de page), monogramme (favicon + élément graphique), en doré plat #C7AB58
 
-## À compléter avant la mise en ligne
-1. **Coordonnées** : rechercher `contact@azha.fr`, `06 00 00 00 00`, `+33600000000`, `Ville, pays` dans `index.html` (contact, pied de page, bloc JSON-LD dans le head).
-2. **contact.php** : `DESTINATAIRE` (adresse pro d'AZHA) et `EXPEDITEUR` (adresse du domaine du site).
-3. **Réseaux sociaux** : liens Instagram, TikTok, LinkedIn (2 endroits).
-4. **Photos** (Amandine) : remplacer chaque `<div class="photo photo-vide" …>` par
-   `<div class="photo"><img src="assets/photos/xxx.webp" alt="description" width="…" height="…"></div>`
-   Format WebP, 1200 px de large maximum.
-5. **Textes à valider** : parcours d'Amandine, descriptions des 6 prestations, présentation et modalités des ateliers (commentaires « À VALIDER » dans le code).
-6. **Avis clients** : 3 témoignages réels et autorisés ; retirer la classe `a-remplacer`.
-7. **Domaine** : ajouter la balise `canonical` (commentée dans le head).
-8. **Mentions légales / confidentialité** : compléter les crochets (statut, adresse, SIRET, hébergeur).
-9. **Logos SVG** : remplacer les PNG par les SVG du drive de Sokhna quand ils sont disponibles (mêmes noms de fichier, extension .svg).
+## Intégré (dossier Drive de Sokhna, 29/12/2026)
+- Textes éditoriaux de toutes les sections, SEO (title + meta description), coordonnées (Ris-Orangis, 06 29 46 32 89)
+- Liens Instagram, TikTok, LinkedIn, Linktree
+- 12 photos converties en WebP (`assets/photos/`), logos officiels sur fond transparent
+- Mentions légales : EI Amandine Teteya, SIREN 884 417 171
+
+## Reste à faire avant la mise en ligne
+1. **E-mail professionnel d'AZHA** (à confirmer avec Amandine) :
+   - `contact.php` ligne 11 : `DESTINATAIRE`
+   - `index.html` : décommenter le bloc E-mail dans la section Contact
+   - `mentions-legales.html` : remplacer « [à confirmer] »
+2. **Avis clients** : les 3 témoignages du document sont marqués comme illustrations. Les remplacer par de vrais avis autorisés, puis supprimer la ligne `note-temoignages` dans index.html.
+3. **Photos** : le dossier Drive les indique comme générées par IA pour la présentation. Les remplacer par les photos professionnelles d'Amandine (surtout son portrait dans « À propos »), mêmes noms de fichiers, format WebP.
+4. **SIREN** : vérifier sur l'extrait officiel.
+5. **Hébergeur** et **domaine** : compléter mentions-legales.html et la balise canonical.
+6. **Police Georgia Pro Cond** : payante (Monotype). Sans licence, le site affiche Georgia.
 
 ## Mise en ligne
 Hébergement PHP mutualisé avec SSL gratuit (Let's Encrypt), par exemple Hostinger, o2switch, OVH.
